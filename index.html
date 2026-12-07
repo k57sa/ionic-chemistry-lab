@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر التفاعلي | الروابط الأيونية</title>
+<style>
+:root{--navy:#10243b;--blue:#176b87;--teal:#22a6a1;--gold:#f3b544;--paper:#f4f8fb;--ink:#193047}
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:linear-gradient(135deg,#eaf4f8,#f8fbfd);color:var(--ink);line-height:1.8}
+header{background:linear-gradient(120deg,var(--navy),#15536b);color:#fff;padding:54px 22px 42px;text-align:center}
+header .tag{display:inline-block;border:1px solid #ffffff55;border-radius:999px;padding:4px 14px;font-size:13px;color:#d8f4f1}
+h1{font-size:clamp(27px,5vw,42px);margin:14px 0 8px}
+header p{max-width:720px;margin:0 auto;color:#e0edf3}
+main{max-width:980px;margin:28px auto;padding:0 18px 50px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:white;border:1px solid #e1eaf0;border-radius:18px;padding:22px;box-shadow:0 8px 24px #15364a0c}
+.card h2{font-size:20px;margin:0 0 8px;color:var(--navy)}
+.lead{font-size:17px}
+.btn{display:inline-block;background:var(--teal);color:white;text-decoration:none;font-weight:bold;padding:13px 22px;border-radius:12px;margin-top:10px;transition:.2s}
+.btn:hover{background:#168b87;transform:translateY(-2px)}
+.btn.secondary{background:var(--navy)}
+.atom{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px 0;flex-wrap:wrap}
+.ion{width:86px;height:86px;border-radius:50%;display:grid;place-items:center;font-size:24px;font-weight:bold;color:#fff;box-shadow:inset 0 -8px 18px #0002}
+.na{background:#2787bb}.cl{background:#20a58d}
+.arrow{font-size:28px;color:var(--gold);font-weight:bold}
+.note{background:#fff8e8;border-right:4px solid var(--gold);padding:12px 15px;border-radius:10px}
+.question{padding:14px 0;border-bottom:1px solid #e7eef2}
+.question:last-child{border:0}
+label{display:block;margin:7px 0;cursor:pointer}
+input{accent-color:var(--teal);margin-left:7px}
+#result{font-weight:bold;margin-top:14px;color:var(--blue)}
+footer{text-align:center;color:#668094;padding:20px;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">مشروع الكيمياء • مختبر افتراضي</span>
+  <h1>الروابط الأيونية والمركبات الأيونية</h1>
+  <p>تعرّف على كيفية انتقال الإلكترونات وتكوّن الأيونات، ثم انتقل إلى المختبر التفاعلي واختبر فهمك.</p>
+</header>
+<main>
+  <section class="card" style="text-align:center">
+    <h2>ابدأ التجربة التفاعلية</h2>
+    <p class="lead">افتح مختبر Craft Lab لمشاهدة التجربة والتفاعل معها مباشرة.</p>
+    <a class="btn" href="https://labcraftai.com/shared/ab3a74a1-b60d-44c8-84ed-8c1411089d9b" target="_blank" rel="noopener noreferrer">افتح مختبر Craft Lab ↗</a>
+    <p style="font-size:13px;color:#718596;margin-bottom:0">إذا لم يفتح الرابط، انسخه وافتحه في متصفحك.</p>
+  </section>
+
+  <section class="grid" style="margin-top:18px">
+    <article class="card">
+      <h2>ما الرابطة الأيونية؟</h2>
+      <p>هي قوة تجاذب كهربائي بين أيونات موجبة وأيونات سالبة، وتتكوّن غالبًا عندما ينتقل إلكترون أو أكثر من ذرة فلز إلى ذرة لافلز.</p>
+    </article>
+    <article class="card">
+      <h2>مثال: كلوريد الصوديوم</h2>
+      <p>تفقد ذرة الصوديوم إلكترونًا فتتحول إلى أيون موجب (Na⁺)، وتكتسبه ذرة الكلور فتتحول إلى أيون سالب (Cl⁻). يتجاذب الأيونان ويتكوّن مركب كلوريد الصوديوم (NaCl).</p>
+    </article>
+  </section>
+
+  <section class="card" style="margin-top:18px">
+    <h2>تصوّر انتقال الإلكترون</h2>
+    <p>الصوديوم يمنح إلكترونًا للكلور، ثم يحدث تجاذب بين الشحنتين المتعاكستين.</p>
+    <div class="atom" aria-label="انتقال إلكترون من الصوديوم إلى الكلور">
+      <div class="ion na">Na</div><div class="arrow">e⁻ ⟶</div><div class="ion cl">Cl</div>
+    </div>
+    <p class="note">تذكّر: الأيون الموجب ينتج عن فقد الإلكترونات، والأيون السالب ينتج عن اكتساب الإلكترونات.</p>
+  </section>
+
+  <section class="card" style="margin-top:18px">
+    <h2>اختبر معلوماتك</h2>
+    <form id="quiz">
+      <div class="question">
+        <strong>1. ماذا يحدث لذرة الصوديوم عند تكوّن Na⁺؟</strong>
+        <label><input type="radio" name="q1" value="a"> تكتسب إلكترونًا</label>
+        <label><input type="radio" name="q1" value="b"> تفقد إلكترونًا</label>
+        <label><input type="radio" name="q1" value="c"> تكتسب بروتونًا</label>
+      </div>
+      <div class="question">
+        <strong>2. ما نوع القوة التي تربط الأيونات في المركب الأيوني؟</strong>
+        <label><input type="radio" name="q2" value="a"> التجاذب الكهربائي</label>
+        <label><input type="radio" name="q2" value="b"> الجاذبية الأرضية</label>
+        <label><input type="radio" name="q2" value="c"> القوة المغناطيسية فقط</label>
+      </div>
+      <div class="question">
+        <strong>3. متى توصل المركبات الأيونية الكهرباء عادةً؟</strong>
+        <label><input type="radio" name="q3" value="a"> وهي صلبة فقط</label>
+        <label><input type="radio" name="q3" value="b"> عند انصهارها أو ذوبانها في الماء</label>
+        <label><input type="radio" name="q3" value="c"> لا توصل الكهرباء أبدًا</label>
+      </div>
+      <button class="btn secondary" type="submit">صحّح إجاباتي</button>
+      <div id="result" role="status" aria-live="polite"></div>
+    </form>
+  </section>
+</main>
+<footer>إعداد مشروع الكيمياء • الروابط الأيونية والمركبات الأيونية</footer>
+<script>
+document.getElementById('quiz').addEventListener('submit',function(e){
+  e.preventDefault();
+  const answers={q1:'b',q2:'a',q3:'b'};
+  let score=0;
+  for(const [q,a] of Object.entries(answers)){
+    const chosen=document.querySelector('input[name="'+q+'"]:checked');
+    if(chosen && chosen.value===a) score++;
+  }
+  const messages=['حاول مرة أخرى، وراجع الشرح ثم أعد المحاولة.','بداية جيدة! راجع الأسئلة التي أخطأت فيها.','أحسنت! إجابتان صحيحتان من 3.','ممتاز! كل إجاباتك صحيحة.'];
+  document.getElementById('result').textContent='نتيجتك: '+score+' من 3 — '+messages[score];
+});
+</script>
+</body>
+</html>
